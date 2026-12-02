@@ -2,6 +2,14 @@
 
 A release candidate may be marked final/ACCEPTED only when all applicable gates pass or a documented, owner-approved release-specific deferral applies to a nonmandatory residual test under [Tests](TESTS.md). Mandatory automated, artifact identity, security and distribution approval gates cannot be waived by regression selection. Post-publication tests remain explicitly pending until executed.
 
+## 0.3.7 — P0 wizard startup hotfix (unreleased)
+
+- [x] Reproduced crash documented and matched to exact published source; scoped fix implemented. [Evidence](evidence/qa/2026-12-02-ragutis-037-wizard-crash.md).
+- [ ] Exact candidate CI: documentation consistency, both-flavor build/lint/unit tests and release assembly.
+- [ ] Target Galaxy A56 debug and focused regression matrix in [Tests](TESTS.md); record actual results. No simulated test substitutes for failing-device confirmation.
+- [ ] Explicit owner acceptance and source merge approval.
+- [ ] Signed GitHub APK and Play upload-key AAB identity/manifest/signature checks; separately authorized distribution and installed update evidence.
+
 ## Historical Play 0.3.5 distribution evidence — 2026-11-22
 
 - [x] Owner confirms an active **closed-test** Play delivery, not Play production.

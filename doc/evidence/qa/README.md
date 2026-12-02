@@ -2,6 +2,10 @@
 
 Store build logs, lint reports/summaries, relevant Logcat excerpts and concise real-device test records here. Evidence files must identify the source version/build and test date. Do not fabricate or backfill missing evidence.
 
+## 0.3.7 P0 hotfix investigation
+
+- [2026-12-02 wizard startup crash](2026-12-02-ragutis-037-wizard-crash.md) — sanitized crash evidence, published source diagnosis and scoped verification plan; fix not yet device-verified.
+
 ## Current 0.3.6 distribution evidence
 
 - [2026-11-26 Play AAB and delivery](2026-11-26-ragutis-036-play-delivery.md) — local signed artifact checks PASS, automatic closed-test update and general functional acceptance reported; installed identity evidence open.

@@ -1,11 +1,15 @@
 # Status
 
-## Ragutis 0.3.6 — GitHub released / Play closed-test delivered
+## Ragutis 0.3.7 — P0 hotfix candidate
 
-**Development version:** 0.3.6
+**Development version:** 0.3.7
 **Latest public release:** 0.3.6
-**Status:** GITHUB SCOPED QA COMPLETE; PLAY CLOSED-TEST FUNCTIONAL ACCEPTANCE OWNER-CONFIRMED; INSTALLED IDENTITY EVIDENCE OPEN
-**Date:** 2026-11-26
+**Status:** P0 HOTFIX IMPLEMENTED; CI AND TARGET DEVICE QA OPEN
+**Date:** 2026-12-02
+
+Wizard startup crash reproduced on Galaxy A56 / One UI 9.0. The proposed correction changes window initialization order only; [F-036](FINDINGS.md) and [release gates](RELEASE_GATES.md) track verification. Sorting is deferred until the P0 is resolved. No 0.3.7 publication.
+
+## Existing 0.3.6 distribution baseline (owner-confirmed 2026-11-26)
 
 - **GitHub:** [v0.3.6/code17](https://github.com/K-Cosmo/ragutis-remote-for-str/releases/tag/v0.3.6), published 2026-11-25. Exact application source `2bcdf023e67eb6f06a7d37f9add3a233711938c7`; published APK digest matches accepted signed candidate. Scoped physical debug 12 PASS/2 N/A, signed AVD R01–R07 PASS and positive online update with retained data/STR control PASS (owner-reported). Owner confirmed the 0.3.6 AVD baseline snapshot was saved. [Release evidence](evidence/qa/2026-11-25-ragutis-036-public-release-acceptance.md).
 - **Google Play:** 0.3.6/code17 closed-test delivery and automatic update confirmed by owner on 2026-11-26. Local signed AAB manifest, upload certificate and validation PASS; same exact source as GitHub. Owner subsequently confirmed that the Play version works satisfactorily and requested acceptance. This is general functional acceptance, not individually recorded test results or an installed version/certificate transcript. Installed identity and Console-side provenance evidence remain open. [Play evidence](evidence/qa/2026-11-26-ragutis-036-play-delivery.md).

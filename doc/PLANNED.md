@@ -4,9 +4,10 @@ This document describes **sequence and dependencies**, not release history or a 
 
 ## Next sequence
 
-1. Record the outstanding Play-delivered 0.3.6 installed identity/provenance evidence in [Release gates](RELEASE_GATES.md); preserve installed data and the saved GitHub AVD baseline.
-2. Reconcile Play artifact provenance, actual backup payload, embedded STR traffic and Data safety declarations; confirm current tester eligibility before any production-access application.
-3. Prioritize remaining work in [Backlog](BACKLOG.md), including the deferred hardware cases; no new release or production rollout implied.
+1. Verify and accept the isolated 0.3.7 P0 wizard hotfix (STR-040), then separately authorize signed artifacts and both distribution channels. Defer STR-039 sorting to the next feature iteration.
+2. Record the outstanding Play-delivered 0.3.6 installed identity/provenance evidence in [Release gates](RELEASE_GATES.md); preserve installed data and the saved GitHub AVD baseline.
+3. Reconcile Play artifact provenance, actual backup payload, embedded STR traffic and Data safety declarations; confirm current tester eligibility before any production-access application.
+4. Prioritize remaining work in [Backlog](BACKLOG.md), including the deferred hardware cases; no new release or production rollout implied.
 
 ## Separate follow-ups
 

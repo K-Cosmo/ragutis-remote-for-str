@@ -59,7 +59,7 @@ The native root owns Android system-bar insets. Toolbar/device-list spacing is c
 
 ## Original Bose-firmware setup
 
-- `BoseSetupProbeActivity`: Android 10+ four-step, model-aware setup wizard plus separate verification and result views.
+- `BoseSetupProbeActivity`: Android 10+ four-step, model-aware setup wizard plus separate verification and result views. Register the root inset listener and install the content view before obtaining the window insets controller or setting system-bar appearance.
 - `BoseWirelessSiteSurvey`, `BoseWirelessProfileXml`, `BoseWirelessProfilePost`, `BoseSupportedUrlsProbe`: bounded, network-scoped interactions with Bose original firmware. State-changing `addWirelessProfile` runs only once after the explicit user action, with no automatic retry.
 - `BoseLanVerification`: bounded same-device recognition after the system returns to the phone's normal Wi-Fi, using local discovery and Bose `/info`.
 - `PendingBoseStore`: local, independent original-firmware speaker records (device identity, optional verified IP, room). These are never saved STR endpoints.

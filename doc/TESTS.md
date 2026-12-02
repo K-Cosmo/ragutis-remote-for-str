@@ -50,6 +50,18 @@ For each candidate, record the last accepted baseline, exact tested source and c
 
 See [Release gates](RELEASE_GATES.md) for acceptance and [Governance](GOVERNANCE.md) for approval boundaries.
 
+## Wizard startup lifecycle regression (STR-040)
+
+For a change to wizard window initialization, run the standard automated gate, then:
+
+- H01: On the previously failing Galaxy A56, open the wizard from Devices. First page appears without crash; dark system-bar icons remain legible and content is not obscured.
+- H02: Cancel/back, reopen at least twice, select model and navigate to the next page, return/cancel. No crash, layout overlap or unexpected transfer. Inspect crash buffer for new app fatal events.
+- H03: Repeat wizard open/cancel and navigation on Pixel AVD; test API 29 legacy bar branch if available, explicitly record unavailable device/API coverage.
+- H04: Existing STR discovery/control, device/room data and return to remote remain functional on debug build; production app remains separately installed. Test DE/EN appearance where practical.
+- H05: Full Bose credential transfer is a distinct hardware operation; do not initiate it merely for launch regression. Any omitted full provisioning/negative-path coverage requires release-specific disposition under risk-based regression rules.
+
+No new source-text-order unit test or Android test dependency for this framework lifecycle defect; JVM tests cannot prove actual DecorView initialization. Device QA is mandatory for H01/H02. Evidence and release acceptance remain separate.
+
 ## Historical 0.3.5 closed-test Play upgrade — scoped device QA (2026-11-22)
 
 The owner reports automatic Google Play installation over an existing GitHub version **without uninstall**, all saved speakers and room assignments intact, STR control working, and both Play/privacy links operational. [Dated evidence](evidence/qa/2026-11-22-play-closed-test-owner-qa.md). This is a **real-device cross-channel functional PASS**. Owner follow-up `dumpsys package` shows installed 0.3.5/code16/targetSdk37, and their `apksigner verify --print-certs` check of the ADB-extracted Play `base.apk` returned the matching app-signing SHA-256 `3CC2E7272D8C2D1433A57C4462DF39ADFE5E8C1931A4A924710C0E4087AA1E32` (**installed signer PASS, owner-reported**). Still not proof of exact uploaded AAB/source SHA, cloud-backup restoration, API-26 Play device compatibility, Play Data safety or 0.3.6 signed-device QA.

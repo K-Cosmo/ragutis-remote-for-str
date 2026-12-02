@@ -10,8 +10,8 @@ android {
         applicationId = "app.strremote.android"
         minSdk = 26
         targetSdk = 37
-        versionCode = 17
-        versionName = "0.3.6"
+        versionCode = 18
+        versionName = "0.3.7"
     }
 
     // One application ID; distribution channels differ only in update routing.

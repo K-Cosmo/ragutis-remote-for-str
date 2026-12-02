@@ -846,6 +846,21 @@ internal class BoseSetupProbeActivity : Activity() {
 
         // Users can take screenshots; password fields stay masked and
         // credentials are never persisted/logged. This is not an admin policy.
+        root.setOnApplyWindowInsetsListener { view, insets ->
+            if (Build.VERSION.SDK_INT >= 30) {
+                val bars = insets.getInsets(WindowInsets.Type.systemBars())
+                view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
+            } else {
+                @Suppress("DEPRECATION")
+                view.setPadding(
+                    insets.systemWindowInsetLeft, insets.systemWindowInsetTop,
+                    insets.systemWindowInsetRight, insets.systemWindowInsetBottom
+                )
+            }
+            insets
+        }
+        setContentView(root)
+        // Install the window decor before accessing its insets controller.
         // Light system bars require dark status/navigation icons.
         val lightBars = Color.rgb(246, 248, 251)
         @Suppress("DEPRECATION")
@@ -862,20 +877,6 @@ internal class BoseSetupProbeActivity : Activity() {
                 View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR or
                     View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
         }
-        root.setOnApplyWindowInsetsListener { view, insets ->
-            if (Build.VERSION.SDK_INT >= 30) {
-                val bars = insets.getInsets(WindowInsets.Type.systemBars())
-                view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
-            } else {
-                @Suppress("DEPRECATION")
-                view.setPadding(
-                    insets.systemWindowInsetLeft, insets.systemWindowInsetTop,
-                    insets.systemWindowInsetRight, insets.systemWindowInsetBottom
-                )
-            }
-            insets
-        }
-        setContentView(root)
         // Initial Spinner selection may be restored before the two optional
         // feedback actions exist; synchronize their visibility after all views.
         renderModelInstructions()
