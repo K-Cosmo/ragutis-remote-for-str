@@ -4,12 +4,13 @@ This register contains **unfinished or explicitly deferred work**. Completed rel
 
 | ID | Work item | Priority | State / next gate |
 |---|---|---:|---|
+| STR-040 | [Wizard window initialization crash](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/29) | P0 | Galaxy A56 debug QA 9/9 PASS (owner-reported); CI, residual regression and release gates pending |
 | PLAY-002 | Verify delivered privacy link, backups, STR WebView traffic and Data safety | P0 | PARTIAL — local AAB manifest PASS, general Play functional acceptance reported; individual link evidence and audits open |
 | PLAY-006 | Verify channel-safe update UX on delivered Play version | P0 | Implementation shipped; owner functional acceptance reported; individual link/routing evidence not separately recorded |
 | PLAY-004 | Verify installed Play upgrade identity and data preservation | P0 | 0.3.5 cross-channel PASS; 0.3.6 automatic delivery reported; general functional acceptance reported; installed signer/version evidence open |
 | PLAY-005 | Store listing/media, real closed testers, test period and production-access application | P1 | PENDING — see [Play Store preparation](PLAY_STORE_PREPARATION.md) |
 | STR-023 | Maintain independent support and STR community discussion | P1 | Follow-up; discussion linked from public README |
-| STR-039 | Device-list sorting by reachability, device name or room; ascending or descending | P2 | REQUEST RECORDED, separate feature; out of scope for 0.3.6 |
+| STR-039 | Device-list sorting by reachability, device name or room; ascending or descending | P2 | DEFERRED until STR-040 P0 is resolved; separate feature |
 | STR-027 | [Deferred negative-path QA](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/7) | P1 | Negative paths untested; positive GitHub AVD update complete |
 | STR-024 | Review residual GitHub-managed old PR refs/caches after historical address cleanup | P1 | PARTIALLY RESOLVED — see [Git history provenance](GIT_HISTORY_PROVENANCE.md) |
 | STR-012 | Additional STR remote/control compatibility across other hardware | P2 | BACKLOG; separate from Bose provisioning |

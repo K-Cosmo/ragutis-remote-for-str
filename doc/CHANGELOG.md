@@ -2,6 +2,10 @@
 
 Only implemented changes belong here. Verification/acceptance evidence remains in `STATUS.md`, `RELEASE_GATES.md` and dated QA records.
 
+## 0.3.7 — unreleased hotfix candidate
+
+- Install the Bose setup wizard root before configuring system-bar appearance to correct the window initialization crash reported on Galaxy A56 / One UI 9.0. Advance to code18; no change to provisioning, permissions or distribution channels.
+
 ## 0.3.6 — 2026-11-25 (GitHub public release; Play closed-test delivery 2026-11-26)
 
 - Release `versionName=0.3.6` / `versionCode=17` as the [public signed GitHub APK](https://github.com/K-Cosmo/ragutis-remote-for-str/releases/tag/v0.3.6), preserving application ID, original signing identity and speaker/room data format. Incorporates the 0.3.5 distribution-channel and privacy changes for GitHub users. The Play flavor was delivered in closed testing on 2026-11-26 (owner-reported).
