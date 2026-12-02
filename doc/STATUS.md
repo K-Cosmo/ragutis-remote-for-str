@@ -4,10 +4,10 @@
 
 **Development version:** 0.3.7
 **Latest public release:** 0.3.6
-**Status:** P0 HOTFIX IMPLEMENTED; CI AND TARGET DEVICE QA OPEN
+**Status:** P0 HOTFIX TARGET DEVICE QA PASS (OWNER-REPORTED); CI AND REMAINING REGRESSION GATES OPEN
 **Date:** 2026-12-02
 
-Wizard startup crash reproduced on Galaxy A56 / One UI 9.0. The proposed correction changes window initialization order only; [F-036](FINDINGS.md) and [release gates](RELEASE_GATES.md) track verification. Sorting is deferred until the P0 is resolved. No 0.3.7 publication.
+Wizard startup crash reproduced on Galaxy A56 / One UI 9.0. The correction changes window initialization order only. Owner reports 9/9 Galaxy A56 debug checks PASS and submitted crash buffer contains only the two original production-package crashes; [F-036](FINDINGS.md) and [release gates](RELEASE_GATES.md) track verification. Sorting is deferred until the P0 is resolved. No 0.3.7 publication.
 
 ## Existing 0.3.6 distribution baseline (owner-confirmed 2026-11-26)
 

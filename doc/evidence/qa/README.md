@@ -4,7 +4,7 @@ Store build logs, lint reports/summaries, relevant Logcat excerpts and concise r
 
 ## 0.3.7 P0 hotfix investigation
 
-- [2026-12-02 wizard startup crash](2026-12-02-ragutis-037-wizard-crash.md) — sanitized crash evidence, published source diagnosis and scoped verification plan; fix not yet device-verified.
+- [2026-12-02 wizard startup crash](2026-12-02-ragutis-037-wizard-crash.md) — sanitized crash evidence, published source diagnosis and scoped Galaxy A56 debug QA 9/9 PASS; remaining regression/CI gates open.
 
 ## Current 0.3.6 distribution evidence
 

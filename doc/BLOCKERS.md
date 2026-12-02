@@ -4,7 +4,7 @@ This document records **current unresolved release blockers**, not completed rel
 
 ## Current release blockers
 
-- **P0 / both channels:** [STR-040](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/29) blocks 0.3.7 acceptance until exact-head CI and Galaxy A56 device verification pass. Published 0.3.6 remains affected; prior scoped QA is not revoked but did not cover this device failure.
+- **P0 / both channels:** [STR-040](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/29) Galaxy A56 scoped debug QA passed; blocks 0.3.7 acceptance until exact-head CI and remaining applicable regression/approval gates are satisfied. Published 0.3.6 remains affected; prior scoped QA is not revoked but did not cover this device failure.
 - **Play closed-test acceptance:** automatic 0.3.6 delivery owner-confirmed; general owner functional acceptance confirmed; installed version/signing identity and separately itemized device checks remain undocumented. Console-side artifact provenance is not independently reconciled.
 - **Play production:** backup/WebView/Data safety review, actual Play device compatibility and current tester eligibility/production-access approval remain open. No production rollout authorized.
 

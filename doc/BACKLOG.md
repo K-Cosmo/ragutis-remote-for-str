@@ -4,7 +4,7 @@ This register contains **unfinished or explicitly deferred work**. Completed rel
 
 | ID | Work item | Priority | State / next gate |
 |---|---|---:|---|
-| STR-040 | [Wizard window initialization crash](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/29) | P0 | Hotfix implemented; exact-head CI and Galaxy A56 QA pending |
+| STR-040 | [Wizard window initialization crash](https://github.com/K-Cosmo/ragutis-remote-for-str/issues/29) | P0 | Galaxy A56 debug QA 9/9 PASS (owner-reported); CI, residual regression and release gates pending |
 | PLAY-002 | Verify delivered privacy link, backups, STR WebView traffic and Data safety | P0 | PARTIAL — local AAB manifest PASS, general Play functional acceptance reported; individual link evidence and audits open |
 | PLAY-006 | Verify channel-safe update UX on delivered Play version | P0 | Implementation shipped; owner functional acceptance reported; individual link/routing evidence not separately recorded |
 | PLAY-004 | Verify installed Play upgrade identity and data preservation | P0 | 0.3.5 cross-channel PASS; 0.3.6 automatic delivery reported; general functional acceptance reported; installed signer/version evidence open |

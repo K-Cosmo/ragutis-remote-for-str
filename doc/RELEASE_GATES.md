@@ -6,7 +6,8 @@ A release candidate may be marked final/ACCEPTED only when all applicable gates 
 
 - [x] Reproduced crash documented and matched to exact published source; scoped fix implemented. [Evidence](evidence/qa/2026-12-02-ragutis-037-wizard-crash.md).
 - [ ] Exact candidate CI: documentation consistency, both-flavor build/lint/unit tests and release assembly.
-- [ ] Target Galaxy A56 debug and focused regression matrix in [Tests](TESTS.md); record actual results. No simulated test substitutes for failing-device confirmation.
+- [x] Target Galaxy A56 debug H01/H02/H04 scoped checks: 9 PASS, 0 FAIL, 0 N/A (owner-reported). Submitted crash buffer contains two original production-package crashes only; no debug-package crash present. [Evidence](evidence/qa/2026-12-02-ragutis-037-wizard-crash.md).
+- [ ] H03 Pixel AVD regression, legacy API branch where available, and H05 full provisioning/negative-path scope disposition under [Tests](TESTS.md). No untested case is PASS.
 - [ ] Explicit owner acceptance and source merge approval.
 - [ ] Signed GitHub APK and Play upload-key AAB identity/manifest/signature checks; separately authorized distribution and installed update evidence.
 
